@@ -33,3 +33,7 @@ and how consumers adopt it.
 - Stack-neutral scaffold template (`docs/templates/scaffold/`) with usage
   guide, self-check validator, and trial evidence (isolated instantiation,
   negative test, registry accommodation).
+
+## Unreleased — repository guidance v1
+
+Adds a portable skill index and link checker. Review local applicability before adoption. Existing released standards and pins are unchanged.

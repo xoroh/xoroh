@@ -1,6 +1,6 @@
 ---
 name: xoroh-repository
-description: Govern work in the xoroh/xoroh OSS coordination hub. Use for any task in this repository: follow the roadmap, registry, standards, and ADRs; select the right specialized skill; scope cross-repository work; and respect authorization boundaries.
+description: "Govern work in the xoroh/xoroh OSS coordination hub. Use for any task in this repository: follow the roadmap, registry, standards, and ADRs; select the right specialized skill; scope cross-repository work; and respect authorization boundaries."
 ---
 
 # xoroh-repository skill
@@ -24,8 +24,8 @@ buildable.
 ## Selecting skills
 
 - New/existing repo onboarding → `xoroh-new-monorepo`.
-- Release work → `oss-release` (generic workflow) + `release-prep`
-  (Xoroh procedure, stops before publication).
+- Release preparation → `release-prep` only. Authorized release workflow → `oss-release`.
+  Stop before each action that lacks explicit approval.
 - Read-only multi-repo inspection → `repository-audit` (never implements).
 - Requested changes across repos → `cross-repo-standardization`.
 - Recurring upkeep (dependency triage, index updates, review cadence) →

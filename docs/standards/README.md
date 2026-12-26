@@ -23,3 +23,5 @@ A label of [MUST] in this directory documents the requirement. It does not
 claim the control is enabled anywhere: repository implementation (files, CI)
 and remotely configured GitHub settings must each be verified separately —
 see "Verify" in `universal-baseline.md`.
+
+[Repository guidance v1](../governance-guide.md) defines the portable documentation and skill checks. The [reference implementation](../../tools/check-guidance.py) is copied during reviewed adoption. This change does not issue a standards tag.

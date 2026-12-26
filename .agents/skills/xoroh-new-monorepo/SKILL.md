@@ -1,6 +1,6 @@
 ---
 name: xoroh-new-monorepo
-description: Onboard a new or existing monorepo onto the Xoroh engineering standards. Use when starting ecosystem work in an unfamiliar repository: discover standards, inspect the target stack, adapt the scaffold template, validate, and record adoption. Stops before releases, permission changes, or cross-repository actions.
+description: "Onboard a new or existing monorepo onto the Xoroh engineering standards. Use when starting ecosystem work in an unfamiliar repository: discover standards, inspect the target stack, adapt the scaffold template, validate, and record adoption. Stops before releases, permission changes, or cross-repository actions."
 ---
 
 # xoroh-new-monorepo skill
