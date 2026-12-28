@@ -18,3 +18,4 @@ the project repository; only ecosystem-wide decisions live here.
 |-----|-------|--------|
 | 001 | Standards distribution model | accepted 2026-10-16 |
 | 002 | Standards versioning policy | accepted 2026-10-16 |
+| 003 | Tiered open-source portfolio model | accepted 2026-12-28 |

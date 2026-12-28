@@ -51,8 +51,10 @@ license reference.
 
 ## 4. Bootstrap or reconcile
 
-For a new repository: instantiate the scaffold, then add the project's
-toolchain, build/test commands, and CI jobs. Classify every top-level
+For a new repository: select the right shape per `docs/adr/0003-tiered-oss-portfolio.md`
+(`single-package`, `monorepo`, or `ecosystem-bucket` — do not force monorepo
+scaffolding on a single-package tool), instantiate the scaffold, then add the
+project's toolchain, build/test commands, and CI jobs. Classify every top-level
 directory per `docs/standards/repository-structure.md` (`apps/` runnable,
 `packages/` distributable, `libs/` internal shared) and introduce `libs/`
 only for a genuine internal shared-library need. For release guidance use the

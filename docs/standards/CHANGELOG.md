@@ -5,6 +5,12 @@ and how consumers adopt it.
 
 ## Unreleased
 
+- ADR-003 accepted (2026-12-28): Tiered Open-Source Portfolio Model (public
+  hub, standalone `monorepo` or `single-package` repositories, and on-demand
+  language-scoped `ecosystem-bucket` workspaces). Added `single-package` and
+  `ecosystem-bucket` profiles to `repository-profiles.md`, and added
+  GitHub-hosted runner, grouped weekly Dependabot, and public-hygiene guard
+  requirements to `universal-baseline.md` and `tools/check-guidance.py`.
 - On-demand standards-audit workflow: self-audit entry in
   `xoroh-repository`, audit entry in the `atlas` skill (pinned vs latest,
   finding classes, read-only default), governing-skill audit requirement in

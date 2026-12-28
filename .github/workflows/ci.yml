@@ -55,3 +55,6 @@ jobs:
 
       - name: Trial scaffold template
         run: bun run check:scaffold-trial
+
+      - name: Check public hygiene
+        run: bun run check:hygiene

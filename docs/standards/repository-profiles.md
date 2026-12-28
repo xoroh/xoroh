@@ -26,12 +26,39 @@ For repositories shipping publishable npm packages.
 - Provenance via Trusted Publishing (OIDC) preferred; no repo-wide npm
   credentials; publish only from a human-approved, environment-gated step.
 
+## `single-package`
+
+For standalone tools, CLIs or single-purpose libraries that warrant their own
+repository (distinct brand, license or maintainer team) without multi-package
+monorepo scaffolding.
+
+- Keep a flat single-package layout (`src/`, `tests/`, `package.json` or
+  `Cargo.toml`); do not add empty `apps/` or `packages/` directories.
+- Pair with `public-library` when publishing to a package registry.
+
 ## `monorepo`
+
+For flagship multi-package projects (e.g. Kern, Axis, Atlas).
 
 - Workspace fan-out with one command (`bun run --filter` or equivalent).
 - Boundary rules documented and gated (e.g. renderer A never imports renderer
   B; generated files never hand-edited) with a freshness check in CI.
-- Changesets configured with the correct `baseBranch`.
+- Changesets (or ecosystem equivalent) configured with the correct `baseBranch`.
+
+## `ecosystem-bucket`
+
+For grouping multiple small reusable libraries that share a single language and
+toolchain (e.g. a TypeScript/Bun workspace or a Rust Cargo workspace), created
+only when real packages exist (ADR-003).
+
+- Single toolchain, single lockfile, single CI pipeline and grouped Dependabot
+  schedule across all member packages.
+- Published package names (`@xoroh/*`, `xoroh-*`) stay repository-independent
+  so any member can graduate to a standalone repository without breaking
+  consumers.
+- Member packages share one license (default MIT); a package needing a
+  different license or separate write-access team gets a standalone repository
+  instead.
 
 ## `docs-site` / `app`
 

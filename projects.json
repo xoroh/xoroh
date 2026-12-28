@@ -21,14 +21,14 @@
     },
     {
       "name": "kern",
-      "purpose": "AI-native design-system platform with independently owned design-system implementations.",
+      "purpose": "AI-native Material Design 3 design system for web and React Native (tokens, components, icons, CLI, MCP).",
       "canonical_repo": "https://github.com/xoroh/kern",
       "default_branch": "main",
       "status": "active",
       "maturity": "tbd-owner-input",
       "maintainers": "tbd-owner-input",
       "license": "MIT",
-      "runtimes": ["bun >=1.3.8", "node (per workflow matrix, if any)"],
+      "runtimes": ["bun >=1.4.3", "node >=20.19"],
       "platforms": ["web (React)", "native (React Native / Expo)"],
       "packages": [
         { "name": "@xoroh/kern", "private": false, "published": false },
@@ -37,15 +37,13 @@
         { "name": "@xoroh/kern-icons", "private": false, "published": false },
         { "name": "@xoroh/kern-mcp", "private": false, "published": false },
         { "name": "@xoroh/kern-contracts", "private": false, "published": false },
-        { "name": "@xoroh/kern-material-3", "private": false, "published": false },
-        { "name": "@xoroh/kern-cli", "private": true, "published": false },
-        { "name": "@xoroh/kern-primitives", "private": true, "published": false }
+        { "name": "@xoroh/kern-cli", "private": false, "published": false }
       ],
       "docs_url": "tbd-owner-input",
       "support_url": "https://github.com/xoroh/kern/issues",
       "release_policy": "Changesets per package; founder-gated publication (HOLD in effect).",
       "security_reporting": "https://github.com/xoroh/kern/security/advisories/new",
-      "ecosystem_relations": ["consumes Xoroh standards (proposed)", "token interop with axis (proposed, DTCG)"]
+      "ecosystem_relations": ["consumes Xoroh standards", "consumes @xoroh/axis for native primitives"]
     },
     {
       "name": "axis",
@@ -69,21 +67,25 @@
     },
     {
       "name": "atlas",
-      "purpose": "Open-source documentation platform for the Xoroh ecosystem.",
+      "purpose": "Open-source documentation engine (core contracts, content parsing, deterministic build outputs) for the Xoroh ecosystem.",
       "canonical_repo": "https://github.com/xoroh/atlas",
       "default_branch": "main",
-      "status": "scaffold",
+      "status": "active",
       "maturity": "tbd-owner-input",
       "maintainers": "tbd-owner-input",
       "license": "MIT",
       "runtimes": ["bun >=1.4.2"],
-      "platforms": ["web (Astro + Starlight)"],
-      "packages": [],
+      "platforms": ["runtime-neutral TypeScript engine (no framework dependency)"],
+      "packages": [
+        { "name": "@xoroh/atlas-core", "private": true, "published": false },
+        { "name": "@xoroh/atlas-content", "private": true, "published": false },
+        { "name": "@xoroh/atlas-build", "private": true, "published": false }
+      ],
       "docs_url": "tbd-owner-input",
       "support_url": "https://github.com/xoroh/atlas/issues",
-      "release_policy": "No publishable artifacts yet; manual release when defined.",
+      "release_policy": "Changesets per package; manual release with human approval (see docs/RELEASING.md in repo).",
       "security_reporting": "https://github.com/xoroh/atlas/security/advisories/new",
-      "ecosystem_relations": ["documents kern, axis, xoroh (proposed; readiness gates apply)"]
+      "ecosystem_relations": ["consumes Xoroh standards", "documents kern, axis, xoroh (planned; readiness gates apply)"]
     }
   ]
 }
