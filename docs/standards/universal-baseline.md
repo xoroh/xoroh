@@ -21,27 +21,36 @@ need recorded justification), [SHOULD] recommended, [MAY] optional.
    red branch is a protection defect, not just a CI defect.
    Verify: `gh api repos/<org>/<repo>/branches/<branch>/protection` (remote).
 5. [MUST] `timeout-minutes` on every CI job (≤ 30; ≤ 10 for scaffold checks).
-6. [SHOULD] Dependabot: `github-actions` weekly everywhere, plus the package
-   ecosystem (`bun`/`npm`) wherever a lockfile has dependencies.
-7. [SHOULD] Secret scanning + push protection enabled; otherwise a dated,
+6. [MUST] GitHub-hosted runners only (`ubuntu-latest`, etc.) for public
+   repositories — never connect public repositories to private self-hosted
+   runners (untrusted fork PR security boundary).
+7. [SHOULD] Grouped weekly Dependabot targeting the repository's default
+   branch: `github-actions` grouped everywhere, plus the package ecosystem
+   (`bun`/`npm`/`cargo`) with minor/patch updates grouped separately from major
+   bumps wherever a lockfile has dependencies.
+8. [SHOULD] Secret scanning + push protection enabled; otherwise a dated,
    risk-accepted exception recorded by the owner. Verify in Organization →
    Code security (remote); never inferred from files.
 
 ## Contribution and governance files
 
-8. [MUST] `CONTRIBUTING.md`, `SECURITY.md` (private-advisory reporting),
+9. [MUST] `CONTRIBUTING.md`, `SECURITY.md` (private-advisory reporting),
    `CODE_OF_CONDUCT.md`, `SUPPORT.md`, MIT `LICENSE`. PR/issue templates with a
    no-secrets checklist; `blank_issues_enabled: false`.
-9. [MUST] Human approval for releases, deployments, pushes to protected
-   branches, and destructive Git operations. Agents and automation stop before
-   these actions.
+10. [MUST] Human approval for releases, deployments, pushes to protected
+    branches, and destructive Git operations. Agents and automation stop before
+    these actions.
 
-## Agent operation
+## Agent operation and public hygiene
 
-10. [MUST] Root `AGENTS.md` with scope, prohibited actions, and reporting
+11. [MUST] Root `AGENTS.md` with scope, prohibited actions, and reporting
     rules (see this repo's `AGENTS.md` as the reference implementation).
-11. [MUST] No committed secrets, tokens, or credentials — in files, lockfiles,
+12. [MUST] No committed secrets, tokens, or credentials — in files, lockfiles,
     logs, or prompts.
+13. [MUST] Public hygiene guard: `scripts/check-public-hygiene.mjs` (run in CI
+    alongside `tools/check-guidance.py`) enforces zero misplaced root scratch
+    plans (`PLAN.md`), zero local filesystem links, and zero internal
+    private-network hostnames in public repositories.
 
 ## Verify
 

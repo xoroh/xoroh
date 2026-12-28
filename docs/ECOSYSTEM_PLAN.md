@@ -1,6 +1,14 @@
 # Xoroh Ecosystem Plan (Authoritative)
 
-> Status: **proposed** — requires owner approval for decisions marked [APPROVAL].
+> Status: **historical baseline (2026-10-16)** — superseded for live project
+> metadata by `projects.json` and for repository-shape selection by
+> `docs/adr/0003-tiered-oss-portfolio.md` (2026-12-28). Since 2026-10-16,
+> `axis` graduated to `main` and published `@xoroh/axis`, `atlas` graduated to
+> `main` as a framework-free documentation engine (`atlas-core`, `atlas-content`,
+> `atlas-build`), and `kern` simplified to Material 3 only. Retained below as the
+> original audit baseline; open approval items (O2/X-02 release roster, X-03
+> remote security scanning) remain tracked.
+>
 > Observation date: 2026-10-16 UTC. Evidence inventory: `docs/audit/EVIDENCE_INVENTORY.md`.
 > This document is the single authoritative ecosystem plan. Older material: none exists
 > in this repository (verified: no `docs/`, no ADRs, no prior plans at HEAD `1a1b2c9`).
