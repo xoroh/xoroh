@@ -5,6 +5,8 @@ description: Run a reusable open-source release workflow (inspect, scope, valida
 
 # oss-release skill
 
+For preparation only, use [release-prep](../release-prep/SKILL.md) and stop before publication. This procedure requires separate authorization for tag, publish and deployment operations.
+
 Reusable release workflow for Xoroh OSS projects. Supports npm packages,
 versioned sites, and other models — adapt the package-specific steps, keep
 the authorization gates. Preparing a release is distinct from publishing it;

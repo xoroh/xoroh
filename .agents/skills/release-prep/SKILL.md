@@ -1,3 +1,8 @@
+---
+name: release-prep
+description: "Use when preparing release evidence. Stop before publishing or tagging."
+---
+
 # release-prep skill
 
 Prepare a repository release and stop before publication. Implements

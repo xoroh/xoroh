@@ -51,19 +51,19 @@
       "name": "axis",
       "purpose": "Design-system-neutral native-mobile behavior and accessibility primitives.",
       "canonical_repo": "https://github.com/xoroh/axis",
-      "default_branch": "development",
-      "status": "scaffold",
+      "default_branch": "main",
+      "status": "active",
       "maturity": "tbd-owner-input",
       "maintainers": "tbd-owner-input",
       "license": "MIT",
       "runtimes": ["bun >=1.3.8"],
-      "platforms": ["tbd-owner-input (native stack undecided)"],
+      "platforms": ["React Native and platform-neutral behavior models"],
       "packages": [
-        { "name": "@xoroh/axis-core", "private": true, "published": false }
+        { "name": "@xoroh/axis", "private": false, "published": true }
       ],
       "docs_url": "tbd-owner-input",
       "support_url": "https://github.com/xoroh/axis/issues",
-      "release_policy": "Manual-only; placeholder package must not publish (see docs/RELEASING.md in repo).",
+      "release_policy": "Manual release workflow with human approval (see docs/RELEASING.md in repo).",
       "security_reporting": "https://github.com/xoroh/axis/security/advisories/new",
       "ecosystem_relations": ["consumes Xoroh standards (proposed)", "token interop with kern (proposed, DTCG)"]
     },
@@ -71,7 +71,7 @@
       "name": "atlas",
       "purpose": "Open-source documentation platform for the Xoroh ecosystem.",
       "canonical_repo": "https://github.com/xoroh/atlas",
-      "default_branch": "development",
+      "default_branch": "main",
       "status": "scaffold",
       "maturity": "tbd-owner-input",
       "maintainers": "tbd-owner-input",

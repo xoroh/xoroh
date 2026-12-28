@@ -17,3 +17,7 @@ MIT License — see `LICENSE`.
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Security policy](SECURITY.md)
 - [Support](SUPPORT.md)
+
+## Working in this repository
+
+[Agent guidance](AGENTS.md) · [Documentation map](docs/README.md)
